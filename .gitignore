@@ -1,0 +1,9 @@
+# Rust
+/target
+
+# 构建产物
+*.exe
+
+# IDE
+.vscode/
+.idea/
