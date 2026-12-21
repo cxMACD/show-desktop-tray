@@ -66,4 +66,4 @@ cargo build --release
 
 ## License
 
-暂未指定许可证。使用前请自行确认使用条款。
+[MIT](LICENSE) — 可自由使用、修改、再分发。
